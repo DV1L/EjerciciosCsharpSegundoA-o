@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "cVjgq1JUfuE=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\dinca\\Documents\\David\\Programación\\2do Año Ing. en Sistemas - Farem\\Programación con Estructuras de Datos\\Clase260824\\Clase260824\\Clase260824.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "Undefined",
+      "level": "Error",
+      "message": "No se pudo descargar el paquete \"Swashbuckle.AspNetCore.SwaggerUI.6.4.0\" de \"https://api.nuget.org/v3-flatcontainer/swashbuckle.aspnetcore.swaggerui/6.4.0/swashbuckle.aspnetcore.swaggerui.6.4.0.nupkg\".\r\nLa descarga de \"https://api.nuget.org/v3-flatcontainer/swashbuckle.aspnetcore.swaggerui/6.4.0/swashbuckle.aspnetcore.swaggerui.6.4.0.nupkg\" agotó el tiempo de espera porque no se recibió ningún dato durante 60000 ms.\r\n  Se produjo una excepción de tipo 'System.TimeoutException'."
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "No se pudo recuperar información sobre \"Swashbuckle.AspNetCore.SwaggerUI\" del origen remoto \"https://api.nuget.org/v3-flatcontainer/swashbuckle.aspnetcore.swaggerui/index.json\".",
+      "libraryId": "Swashbuckle.AspNetCore.SwaggerUI"
+    }
+  ]
+}

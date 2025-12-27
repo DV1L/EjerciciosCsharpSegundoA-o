@@ -1,0 +1,14 @@
+C:\Users\dinca\source\repos\Pilas\Ejercicio 1 - Pilas\bin\Debug\net8.0\Ejercicio 1 - Pilas.exe
+C:\Users\dinca\source\repos\Pilas\Ejercicio 1 - Pilas\bin\Debug\net8.0\Ejercicio 1 - Pilas.deps.json
+C:\Users\dinca\source\repos\Pilas\Ejercicio 1 - Pilas\bin\Debug\net8.0\Ejercicio 1 - Pilas.runtimeconfig.json
+C:\Users\dinca\source\repos\Pilas\Ejercicio 1 - Pilas\bin\Debug\net8.0\Ejercicio 1 - Pilas.dll
+C:\Users\dinca\source\repos\Pilas\Ejercicio 1 - Pilas\bin\Debug\net8.0\Ejercicio 1 - Pilas.pdb
+C:\Users\dinca\source\repos\Pilas\Ejercicio 1 - Pilas\obj\Debug\net8.0\Ejercicio 1 - Pilas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dinca\source\repos\Pilas\Ejercicio 1 - Pilas\obj\Debug\net8.0\Ejercicio 1 - Pilas.AssemblyInfoInputs.cache
+C:\Users\dinca\source\repos\Pilas\Ejercicio 1 - Pilas\obj\Debug\net8.0\Ejercicio 1 - Pilas.AssemblyInfo.cs
+C:\Users\dinca\source\repos\Pilas\Ejercicio 1 - Pilas\obj\Debug\net8.0\Ejercicio 1 - Pilas.csproj.CoreCompileInputs.cache
+C:\Users\dinca\source\repos\Pilas\Ejercicio 1 - Pilas\obj\Debug\net8.0\Ejercicio 1 - Pilas.dll
+C:\Users\dinca\source\repos\Pilas\Ejercicio 1 - Pilas\obj\Debug\net8.0\refint\Ejercicio 1 - Pilas.dll
+C:\Users\dinca\source\repos\Pilas\Ejercicio 1 - Pilas\obj\Debug\net8.0\Ejercicio 1 - Pilas.pdb
+C:\Users\dinca\source\repos\Pilas\Ejercicio 1 - Pilas\obj\Debug\net8.0\Ejercicio 1 - Pilas.genruntimeconfig.cache
+C:\Users\dinca\source\repos\Pilas\Ejercicio 1 - Pilas\obj\Debug\net8.0\ref\Ejercicio 1 - Pilas.dll

@@ -1,0 +1,14 @@
+C:\Users\dinca\source\repos\Pilas\Ejercicio 2 - Tareas Pendientes\bin\Debug\net8.0\Ejercicio 2 - Tareas Pendientes.exe
+C:\Users\dinca\source\repos\Pilas\Ejercicio 2 - Tareas Pendientes\bin\Debug\net8.0\Ejercicio 2 - Tareas Pendientes.deps.json
+C:\Users\dinca\source\repos\Pilas\Ejercicio 2 - Tareas Pendientes\bin\Debug\net8.0\Ejercicio 2 - Tareas Pendientes.runtimeconfig.json
+C:\Users\dinca\source\repos\Pilas\Ejercicio 2 - Tareas Pendientes\bin\Debug\net8.0\Ejercicio 2 - Tareas Pendientes.dll
+C:\Users\dinca\source\repos\Pilas\Ejercicio 2 - Tareas Pendientes\bin\Debug\net8.0\Ejercicio 2 - Tareas Pendientes.pdb
+C:\Users\dinca\source\repos\Pilas\Ejercicio 2 - Tareas Pendientes\obj\Debug\net8.0\Ejercicio 2 - Tareas Pendientes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dinca\source\repos\Pilas\Ejercicio 2 - Tareas Pendientes\obj\Debug\net8.0\Ejercicio 2 - Tareas Pendientes.AssemblyInfoInputs.cache
+C:\Users\dinca\source\repos\Pilas\Ejercicio 2 - Tareas Pendientes\obj\Debug\net8.0\Ejercicio 2 - Tareas Pendientes.AssemblyInfo.cs
+C:\Users\dinca\source\repos\Pilas\Ejercicio 2 - Tareas Pendientes\obj\Debug\net8.0\Ejercicio 2 - Tareas Pendientes.csproj.CoreCompileInputs.cache
+C:\Users\dinca\source\repos\Pilas\Ejercicio 2 - Tareas Pendientes\obj\Debug\net8.0\Ejercicio 2 - Tareas Pendientes.dll
+C:\Users\dinca\source\repos\Pilas\Ejercicio 2 - Tareas Pendientes\obj\Debug\net8.0\refint\Ejercicio 2 - Tareas Pendientes.dll
+C:\Users\dinca\source\repos\Pilas\Ejercicio 2 - Tareas Pendientes\obj\Debug\net8.0\Ejercicio 2 - Tareas Pendientes.pdb
+C:\Users\dinca\source\repos\Pilas\Ejercicio 2 - Tareas Pendientes\obj\Debug\net8.0\Ejercicio 2 - Tareas Pendientes.genruntimeconfig.cache
+C:\Users\dinca\source\repos\Pilas\Ejercicio 2 - Tareas Pendientes\obj\Debug\net8.0\ref\Ejercicio 2 - Tareas Pendientes.dll

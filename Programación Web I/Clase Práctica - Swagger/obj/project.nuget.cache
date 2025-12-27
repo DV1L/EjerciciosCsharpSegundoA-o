@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "FO3UxS0D78Q=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\dinca\\Documents\\David\\Programación\\2do Año Ing. en Sistemas - Farem\\Programación Web I\\Clase Práctica - Swagger\\Clase Práctica - Swagger\\Clase Práctica - Swagger.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dinca\\.nuget\\packages\\microsoft.extensions.apidescription.server\\3.0.0\\microsoft.extensions.apidescription.server.3.0.0.nupkg.sha512",
+    "C:\\Users\\dinca\\.nuget\\packages\\microsoft.openapi\\1.2.3\\microsoft.openapi.1.2.3.nupkg.sha512",
+    "C:\\Users\\dinca\\.nuget\\packages\\swashbuckle.aspnetcore\\6.0.0\\swashbuckle.aspnetcore.6.0.0.nupkg.sha512",
+    "C:\\Users\\dinca\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.0.0\\swashbuckle.aspnetcore.swagger.6.0.0.nupkg.sha512",
+    "C:\\Users\\dinca\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\6.0.0\\swashbuckle.aspnetcore.swaggergen.6.0.0.nupkg.sha512",
+    "C:\\Users\\dinca\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\6.0.0\\swashbuckle.aspnetcore.swaggerui.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

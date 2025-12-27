@@ -1,0 +1,14 @@
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Colas\SistemaDeAtenciónAlCliente\bin\Debug\net8.0\SistemaDeAtenciónAlCliente.exe
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Colas\SistemaDeAtenciónAlCliente\bin\Debug\net8.0\SistemaDeAtenciónAlCliente.deps.json
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Colas\SistemaDeAtenciónAlCliente\bin\Debug\net8.0\SistemaDeAtenciónAlCliente.runtimeconfig.json
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Colas\SistemaDeAtenciónAlCliente\bin\Debug\net8.0\SistemaDeAtenciónAlCliente.dll
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Colas\SistemaDeAtenciónAlCliente\bin\Debug\net8.0\SistemaDeAtenciónAlCliente.pdb
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Colas\SistemaDeAtenciónAlCliente\obj\Debug\net8.0\SistemaDeAtenciónAlCliente.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Colas\SistemaDeAtenciónAlCliente\obj\Debug\net8.0\SistemaDeAtenciónAlCliente.AssemblyInfoInputs.cache
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Colas\SistemaDeAtenciónAlCliente\obj\Debug\net8.0\SistemaDeAtenciónAlCliente.AssemblyInfo.cs
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Colas\SistemaDeAtenciónAlCliente\obj\Debug\net8.0\SistemaDeAtenciónAlCliente.csproj.CoreCompileInputs.cache
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Colas\SistemaDeAtenciónAlCliente\obj\Debug\net8.0\SistemaDeAtenciónAlCliente.dll
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Colas\SistemaDeAtenciónAlCliente\obj\Debug\net8.0\refint\SistemaDeAtenciónAlCliente.dll
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Colas\SistemaDeAtenciónAlCliente\obj\Debug\net8.0\SistemaDeAtenciónAlCliente.pdb
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Colas\SistemaDeAtenciónAlCliente\obj\Debug\net8.0\SistemaDeAtenciónAlCliente.genruntimeconfig.cache
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Colas\SistemaDeAtenciónAlCliente\obj\Debug\net8.0\ref\SistemaDeAtenciónAlCliente.dll

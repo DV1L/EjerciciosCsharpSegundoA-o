@@ -1,0 +1,10 @@
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Ventas\Ventas\bin\Debug\Ventas.exe.config
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Ventas\Ventas\bin\Debug\Ventas.exe
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Ventas\Ventas\bin\Debug\Ventas.pdb
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Ventas\Ventas\obj\Debug\Ventas.csproj.AssemblyReference.cache
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Ventas\Ventas\obj\Debug\Ventas.Form1.resources
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Ventas\Ventas\obj\Debug\Ventas.Properties.Resources.resources
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Ventas\Ventas\obj\Debug\Ventas.csproj.GenerateResource.cache
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Ventas\Ventas\obj\Debug\Ventas.csproj.CoreCompileInputs.cache
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Ventas\Ventas\obj\Debug\Ventas.exe
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\Ventas\Ventas\obj\Debug\Ventas.pdb

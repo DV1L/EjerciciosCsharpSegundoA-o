@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n con Estructuras de Datos\\Ventas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72AB64D0-3C23-4821-8423-EDEAE9D03FDC}|Ventas\\Ventas.csproj|c:\\users\\dinca\\documents\\david\\programaci\u00F3n\\2do a\u00F1o ing. en sistemas - farem\\programaci\u00F3n con estructuras de datos\\ventas\\ventas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72AB64D0-3C23-4821-8423-EDEAE9D03FDC}|Ventas\\Ventas.csproj|solutionrelative:ventas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72AB64D0-3C23-4821-8423-EDEAE9D03FDC}|Ventas\\Ventas.csproj|c:\\users\\dinca\\documents\\david\\programaci\u00F3n\\2do a\u00F1o ing. en sistemas - farem\\programaci\u00F3n con estructuras de datos\\ventas\\ventas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{72AB64D0-3C23-4821-8423-EDEAE9D03FDC}|Ventas\\Ventas.csproj|solutionrelative:ventas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n con Estructuras de Datos\\Ventas\\Ventas\\Form1.cs",
+              "RelativeDocumentMoniker": "Ventas\\Form1.cs",
+              "ToolTip": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n con Estructuras de Datos\\Ventas\\Ventas\\Form1.cs",
+              "RelativeToolTip": "Ventas\\Form1.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAcwBwAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T22:32:17.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n con Estructuras de Datos\\Ventas\\Ventas\\Form1.cs",
+              "RelativeDocumentMoniker": "Ventas\\Form1.cs",
+              "ToolTip": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n con Estructuras de Datos\\Ventas\\Ventas\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Ventas\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T22:19:43.118Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

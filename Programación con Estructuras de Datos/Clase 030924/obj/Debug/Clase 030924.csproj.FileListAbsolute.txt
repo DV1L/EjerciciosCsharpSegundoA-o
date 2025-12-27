@@ -1,0 +1,10 @@
+C:\Users\dinca\source\repos\Clase 030924\Clase 030924\obj\Debug\Clase 030924.csproj.AssemblyReference.cache
+C:\Users\dinca\source\repos\Clase 030924\Clase 030924\obj\Debug\Clase_030924.Form1.resources
+C:\Users\dinca\source\repos\Clase 030924\Clase 030924\obj\Debug\Clase_030924.Properties.Resources.resources
+C:\Users\dinca\source\repos\Clase 030924\Clase 030924\obj\Debug\Clase 030924.csproj.GenerateResource.cache
+C:\Users\dinca\source\repos\Clase 030924\Clase 030924\obj\Debug\Clase 030924.csproj.CoreCompileInputs.cache
+C:\Users\dinca\source\repos\Clase 030924\Clase 030924\bin\Debug\Clase 030924.exe.config
+C:\Users\dinca\source\repos\Clase 030924\Clase 030924\bin\Debug\Clase 030924.exe
+C:\Users\dinca\source\repos\Clase 030924\Clase 030924\bin\Debug\Clase 030924.pdb
+C:\Users\dinca\source\repos\Clase 030924\Clase 030924\obj\Debug\Clase 030924.exe
+C:\Users\dinca\source\repos\Clase 030924\Clase 030924\obj\Debug\Clase 030924.pdb

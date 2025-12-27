@@ -1,0 +1,14 @@
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\EjerciciosArrays\EjerciciosArrays\bin\Debug\net8.0\EjerciciosArrays.exe
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\EjerciciosArrays\EjerciciosArrays\bin\Debug\net8.0\EjerciciosArrays.deps.json
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\EjerciciosArrays\EjerciciosArrays\bin\Debug\net8.0\EjerciciosArrays.runtimeconfig.json
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\EjerciciosArrays\EjerciciosArrays\bin\Debug\net8.0\EjerciciosArrays.dll
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\EjerciciosArrays\EjerciciosArrays\bin\Debug\net8.0\EjerciciosArrays.pdb
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\EjerciciosArrays\EjerciciosArrays\obj\Debug\net8.0\EjerciciosArrays.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\EjerciciosArrays\EjerciciosArrays\obj\Debug\net8.0\EjerciciosArrays.AssemblyInfoInputs.cache
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\EjerciciosArrays\EjerciciosArrays\obj\Debug\net8.0\EjerciciosArrays.AssemblyInfo.cs
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\EjerciciosArrays\EjerciciosArrays\obj\Debug\net8.0\EjerciciosArrays.csproj.CoreCompileInputs.cache
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\EjerciciosArrays\EjerciciosArrays\obj\Debug\net8.0\EjerciciosArrays.dll
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\EjerciciosArrays\EjerciciosArrays\obj\Debug\net8.0\refint\EjerciciosArrays.dll
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\EjerciciosArrays\EjerciciosArrays\obj\Debug\net8.0\EjerciciosArrays.pdb
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\EjerciciosArrays\EjerciciosArrays\obj\Debug\net8.0\EjerciciosArrays.genruntimeconfig.cache
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación con Estructuras de Datos\EjerciciosArrays\EjerciciosArrays\obj\Debug\net8.0\ref\EjerciciosArrays.dll

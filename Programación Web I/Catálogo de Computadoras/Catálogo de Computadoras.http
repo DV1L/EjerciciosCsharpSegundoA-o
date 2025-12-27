@@ -1,0 +1,6 @@
+@Catálogo_de_Computadoras_HostAddress = http://localhost:5240
+
+GET {{Catálogo_de_Computadoras_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

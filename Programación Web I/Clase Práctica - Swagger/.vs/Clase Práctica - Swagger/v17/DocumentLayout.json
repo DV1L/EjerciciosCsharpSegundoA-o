@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n Web I\\Clase Pr\u00E1ctica - Swagger\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06CFA105-BA6A-436B-9D56-694A392CEFC0}|Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger.csproj|c:\\users\\dinca\\documents\\david\\programaci\u00F3n\\2do a\u00F1o ing. en sistemas - farem\\programaci\u00F3n web i\\clase pr\u00E1ctica - swagger\\clase pr\u00E1ctica - swagger\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06CFA105-BA6A-436B-9D56-694A392CEFC0}|Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger.csproj|solutionrelative:clase pr\u00E1ctica - swagger\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06CFA105-BA6A-436B-9D56-694A392CEFC0}|Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger.csproj|c:\\users\\dinca\\documents\\david\\programaci\u00F3n\\2do a\u00F1o ing. en sistemas - farem\\programaci\u00F3n web i\\clase pr\u00E1ctica - swagger\\clase pr\u00E1ctica - swagger\\controllers\\tareascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06CFA105-BA6A-436B-9D56-694A392CEFC0}|Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger.csproj|solutionrelative:clase pr\u00E1ctica - swagger\\controllers\\tareascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06CFA105-BA6A-436B-9D56-694A392CEFC0}|Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger.csproj|c:\\users\\dinca\\documents\\david\\programaci\u00F3n\\2do a\u00F1o ing. en sistemas - farem\\programaci\u00F3n web i\\clase pr\u00E1ctica - swagger\\clase pr\u00E1ctica - swagger\\clase pr\u00E1ctica - swagger.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{06CFA105-BA6A-436B-9D56-694A392CEFC0}|Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger.csproj|solutionrelative:clase pr\u00E1ctica - swagger\\clase pr\u00E1ctica - swagger.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06CFA105-BA6A-436B-9D56-694A392CEFC0}|Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger.csproj|c:\\users\\dinca\\documents\\david\\programaci\u00F3n\\2do a\u00F1o ing. en sistemas - farem\\programaci\u00F3n web i\\clase pr\u00E1ctica - swagger\\clase pr\u00E1ctica - swagger\\controllers\\sumacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06CFA105-BA6A-436B-9D56-694A392CEFC0}|Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger.csproj|solutionrelative:clase pr\u00E1ctica - swagger\\controllers\\sumacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06CFA105-BA6A-436B-9D56-694A392CEFC0}|Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger.csproj|c:\\users\\dinca\\documents\\david\\programaci\u00F3n\\2do a\u00F1o ing. en sistemas - farem\\programaci\u00F3n web i\\clase pr\u00E1ctica - swagger\\clase pr\u00E1ctica - swagger\\controllers\\edadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06CFA105-BA6A-436B-9D56-694A392CEFC0}|Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger.csproj|solutionrelative:clase pr\u00E1ctica - swagger\\controllers\\edadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06CFA105-BA6A-436B-9D56-694A392CEFC0}|Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger.csproj|c:\\users\\dinca\\documents\\david\\programaci\u00F3n\\2do a\u00F1o ing. en sistemas - farem\\programaci\u00F3n web i\\clase pr\u00E1ctica - swagger\\clase pr\u00E1ctica - swagger\\controllers\\bienvenidacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06CFA105-BA6A-436B-9D56-694A392CEFC0}|Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger.csproj|solutionrelative:clase pr\u00E1ctica - swagger\\controllers\\bienvenidacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TareasController.cs",
+              "DocumentMoniker": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n Web I\\Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger\\Controllers\\TareasController.cs",
+              "RelativeDocumentMoniker": "Clase Pr\u00E1ctica - Swagger\\Controllers\\TareasController.cs",
+              "ToolTip": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n Web I\\Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger\\Controllers\\TareasController.cs",
+              "RelativeToolTip": "Clase Pr\u00E1ctica - Swagger\\Controllers\\TareasController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T22:53:47.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Clase Pr\u00E1ctica - Swagger.csproj",
+              "DocumentMoniker": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n Web I\\Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger.csproj",
+              "RelativeDocumentMoniker": "Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger.csproj",
+              "ToolTip": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n Web I\\Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger.csproj",
+              "RelativeToolTip": "Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-20T22:29:47.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n Web I\\Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger\\Program.cs",
+              "RelativeDocumentMoniker": "Clase Pr\u00E1ctica - Swagger\\Program.cs",
+              "ToolTip": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n Web I\\Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger\\Program.cs",
+              "RelativeToolTip": "Clase Pr\u00E1ctica - Swagger\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T21:59:13.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SumaController.cs",
+              "DocumentMoniker": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n Web I\\Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger\\Controllers\\SumaController.cs",
+              "RelativeDocumentMoniker": "Clase Pr\u00E1ctica - Swagger\\Controllers\\SumaController.cs",
+              "ToolTip": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n Web I\\Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger\\Controllers\\SumaController.cs",
+              "RelativeToolTip": "Clase Pr\u00E1ctica - Swagger\\Controllers\\SumaController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T22:22:21.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EdadController.cs",
+              "DocumentMoniker": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n Web I\\Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger\\Controllers\\EdadController.cs",
+              "RelativeDocumentMoniker": "Clase Pr\u00E1ctica - Swagger\\Controllers\\EdadController.cs",
+              "ToolTip": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n Web I\\Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger\\Controllers\\EdadController.cs",
+              "RelativeToolTip": "Clase Pr\u00E1ctica - Swagger\\Controllers\\EdadController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T22:21:44.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BienvenidaController.cs",
+              "DocumentMoniker": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n Web I\\Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger\\Controllers\\BienvenidaController.cs",
+              "RelativeDocumentMoniker": "Clase Pr\u00E1ctica - Swagger\\Controllers\\BienvenidaController.cs",
+              "ToolTip": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n Web I\\Clase Pr\u00E1ctica - Swagger\\Clase Pr\u00E1ctica - Swagger\\Controllers\\BienvenidaController.cs",
+              "RelativeToolTip": "Clase Pr\u00E1ctica - Swagger\\Controllers\\BienvenidaController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T22:09:59.877Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

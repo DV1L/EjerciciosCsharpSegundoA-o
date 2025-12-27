@@ -1,0 +1,14 @@
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación Web I\Clase Práctica\Clase Práctica\bin\Debug\net8.0\Clase Práctica.exe
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación Web I\Clase Práctica\Clase Práctica\bin\Debug\net8.0\Clase Práctica.deps.json
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación Web I\Clase Práctica\Clase Práctica\bin\Debug\net8.0\Clase Práctica.runtimeconfig.json
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación Web I\Clase Práctica\Clase Práctica\bin\Debug\net8.0\Clase Práctica.dll
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación Web I\Clase Práctica\Clase Práctica\bin\Debug\net8.0\Clase Práctica.pdb
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación Web I\Clase Práctica\Clase Práctica\obj\Debug\net8.0\Clase Práctica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación Web I\Clase Práctica\Clase Práctica\obj\Debug\net8.0\Clase Práctica.AssemblyInfoInputs.cache
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación Web I\Clase Práctica\Clase Práctica\obj\Debug\net8.0\Clase Práctica.AssemblyInfo.cs
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación Web I\Clase Práctica\Clase Práctica\obj\Debug\net8.0\Clase Práctica.csproj.CoreCompileInputs.cache
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación Web I\Clase Práctica\Clase Práctica\obj\Debug\net8.0\Clase Práctica.dll
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación Web I\Clase Práctica\Clase Práctica\obj\Debug\net8.0\refint\Clase Práctica.dll
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación Web I\Clase Práctica\Clase Práctica\obj\Debug\net8.0\Clase Práctica.pdb
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación Web I\Clase Práctica\Clase Práctica\obj\Debug\net8.0\Clase Práctica.genruntimeconfig.cache
+C:\Users\dinca\Documents\David\Programación\2do Año Ing. en Sistemas - Farem\Programación Web I\Clase Práctica\Clase Práctica\obj\Debug\net8.0\ref\Clase Práctica.dll

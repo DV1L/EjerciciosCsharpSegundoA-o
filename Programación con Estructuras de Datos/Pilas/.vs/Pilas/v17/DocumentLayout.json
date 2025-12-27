@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n con Estructuras de Datos\\Pilas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6464DFB0-9245-41D2-88F8-25EFA716678E}|Ejercicio 2 - Tareas Pendientes\\Ejercicio 2 - Tareas Pendientes.csproj|c:\\users\\dinca\\documents\\david\\programaci\u00F3n\\2do a\u00F1o ing. en sistemas - farem\\programaci\u00F3n con estructuras de datos\\pilas\\ejercicio 2 - tareas pendientes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6464DFB0-9245-41D2-88F8-25EFA716678E}|Ejercicio 2 - Tareas Pendientes\\Ejercicio 2 - Tareas Pendientes.csproj|solutionrelative:ejercicio 2 - tareas pendientes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B966ACBB-79A5-4500-A9D4-0D246FBECEDD}|Ejercicio 1 - Pilas\\Ejercicio 1 - Platos por Lavar.csproj|c:\\users\\dinca\\documents\\david\\programaci\u00F3n\\2do a\u00F1o ing. en sistemas - farem\\programaci\u00F3n con estructuras de datos\\pilas\\ejercicio 1 - pilas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B966ACBB-79A5-4500-A9D4-0D246FBECEDD}|Ejercicio 1 - Pilas\\Ejercicio 1 - Platos por Lavar.csproj|solutionrelative:ejercicio 1 - pilas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1778B58-AC34-449B-B982-8EEB2F3FFDF7}|Pilas\\Pilas.csproj|c:\\users\\dinca\\documents\\david\\programaci\u00F3n\\2do a\u00F1o ing. en sistemas - farem\\programaci\u00F3n con estructuras de datos\\pilas\\pilas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1778B58-AC34-449B-B982-8EEB2F3FFDF7}|Pilas\\Pilas.csproj|solutionrelative:pilas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n con Estructuras de Datos\\Pilas\\Ejercicio 2 - Tareas Pendientes\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio 2 - Tareas Pendientes\\Program.cs",
+              "ToolTip": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n con Estructuras de Datos\\Pilas\\Ejercicio 2 - Tareas Pendientes\\Program.cs",
+              "RelativeToolTip": "Ejercicio 2 - Tareas Pendientes\\Program.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABEAAABQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-20T22:51:02.579Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n con Estructuras de Datos\\Pilas\\Ejercicio 1 - Pilas\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio 1 - Pilas\\Program.cs",
+              "ToolTip": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n con Estructuras de Datos\\Pilas\\Ejercicio 1 - Pilas\\Program.cs",
+              "RelativeToolTip": "Ejercicio 1 - Pilas\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-20T22:41:29.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n con Estructuras de Datos\\Pilas\\Pilas\\Program.cs",
+              "RelativeDocumentMoniker": "Pilas\\Program.cs",
+              "ToolTip": "C:\\Users\\dinca\\Documents\\David\\Programaci\u00F3n\\2do A\u00F1o Ing. en Sistemas - Farem\\Programaci\u00F3n con Estructuras de Datos\\Pilas\\Pilas\\Program.cs",
+              "RelativeToolTip": "Pilas\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-20T21:08:15.785Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
